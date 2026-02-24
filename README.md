@@ -1,3 +1,13 @@
+---
+title: Reborn — AI-Powered Deep Learning Exam Engine
+emoji: 🧠
+colorFrom: blue
+colorTo: purple
+sdk: docker
+app_file: app.py
+pinned: false
+---
+
 # 🧠 Reborn — AI-Powered Deep Learning Exam Engine
 
 > Transforming course material into adaptive AI-driven exam simulations.
