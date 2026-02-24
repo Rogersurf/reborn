@@ -5,4 +5,4 @@ pdfplumber
 pymupdf
 sentence-transformers
 transformers
-torchg
+torch
