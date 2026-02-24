@@ -1,4 +1,8 @@
 streamlit
 huggingface_hub
 python-dotenv
+pdfplumber
 pymupdf
+sentence-transformers
+transformers
+torchg
