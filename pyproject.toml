@@ -1,0 +1,16 @@
+[project]
+name = "reborn"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "huggingface-hub>=1.4.1",
+    "pandas>=2.3.3",
+    "pdfplumber>=0.11.9",
+    "python-dotenv>=1.2.1",
+    "sentence-transformers>=5.2.3",
+    "streamlit>=1.54.0",
+    "torch>=2.10.0",
+    "transformers>=5.2.0",
+]
